@@ -1,2 +1,4 @@
-0
-Checklist|Read Scriptures|I want to read my scriptures every night|15|7|50|0
+300
+SimpleGoal|Read scriptures|read scriptures|50|True
+Eternal|Go to the temple|Go to the temple|100
+Checklist|Talk in church|give a talk in church|150|4|300|1
