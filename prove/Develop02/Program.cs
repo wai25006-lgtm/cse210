@@ -74,8 +74,6 @@ class Program
                 {
                     Console.WriteLine("You don't have permission to save there.");
                 }
-
-                journal.SaveToFile(filename);
             }
 
             else if (choice == "4")
@@ -99,8 +97,6 @@ class Program
                 {
                     Console.WriteLine("The file doesn't have the expected journal format.");
                 }
-
-                journal.LoadFromFile(filename);
             }
         }
 
